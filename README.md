@@ -1,19 +1,19 @@
-# 🤖 AI Test Automation Agent
+# AI Test Automation Agent
 
 AI-powered test automation agent that generates Unit Tests and Integration Tests from existing JavaScript code using OpenAI's GPT models.
 
-## ✨ Features
+## Features
 
-- **🧪 Automatic Test Generation**: Generate comprehensive Unit Tests and Integration Tests from existing code
-- **🤖 AI-Powered**: Uses OpenAI's GPT-4 for intelligent test generation
-- **📊 Code Analysis**: Analyzes code structure, complexity, and dependencies
-- **🏃‍♂️ Test Execution**: Run generated tests with Jest
-- **📈 Coverage Reports**: Generate detailed coverage and performance reports
-- **🎨 Beautiful Reports**: HTML, JSON, and Markdown report formats
-- **⚡ CLI Interface**: Easy-to-use command line interface
-- **🔧 Configurable**: Customizable test frameworks and options
+- **Automatic Test Generation**: Generate comprehensive Unit Tests and Integration Tests from existing code
+- **AI-Powered**: Uses OpenAI's GPT-4 for intelligent test generation
+- **Code Analysis**: Analyzes code structure, complexity, and dependencies
+- **Test Execution**: Run generated tests with Jest
+- **Coverage Reports**: Generate detailed coverage and performance reports
+- **Multiple Report Formats**: HTML, JSON, and Markdown report formats
+- **CLI Interface**: Easy-to-use command line interface
+- **Configurable**: Customizable test frameworks and options
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -91,7 +91,7 @@ npm run demo
 node demo.js
 ```
 
-## 📖 Commands
+## Commands
 
 ### `generate <path>`
 Generate tests for files or directories.
@@ -174,7 +174,7 @@ node src/index.js workflow src/examples/sample-code.js --report-format html
 node src/index.js workflow src/ --no-run
 ```
 
-## 🏗️ Architecture
+## Architecture
 
 The AI Test Automation Agent consists of several key components:
 
@@ -194,7 +194,7 @@ The AI Test Automation Agent consists of several key components:
 4. **Test Execution**: Runs the generated tests using Jest
 5. **Report Generation**: Creates detailed reports with coverage and analysis
 
-## 📊 Generated Test Types
+##  Generated Test Types
 
 ### Unit Tests
 - Function-level testing
@@ -210,10 +210,10 @@ The AI Test Automation Agent consists of several key components:
 - External service integration
 - End-to-end workflows
 
-## 🎨 Report Formats
+## Report Formats
 
 ### HTML Report
-Beautiful, interactive HTML reports with:
+Interactive HTML reports with:
 - Summary statistics
 - Coverage visualization
 - File-by-file analysis
@@ -238,7 +238,7 @@ The agent automatically generates Jest configuration files with:
 - File matching patterns
 - Setup and teardown scripts
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ai-test-automation-agent/
@@ -262,7 +262,7 @@ ai-test-automation-agent/
 └── README.md
 ```
 
-## 🧪 Example Usage
+##  Example Usage
 
 Let's generate tests for the sample code:
 
@@ -285,7 +285,7 @@ npm run workflow src/examples/sample-code.js --report-format html
 npm run demo
 ```
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -293,18 +293,13 @@ npm run demo
 4. Add tests for new functionality
 5. Submit a pull request
 
-## 📄 License
-
-MIT License - see LICENSE file for details
-
-## 🆘 Support
 
 For issues and questions:
 1. Check the documentation
 2. Search existing issues
 3. Create a new issue with detailed description
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Support for TypeScript
 - Additional test frameworks (Mocha, Jasmine)
@@ -314,7 +309,7 @@ For issues and questions:
 - Performance benchmarking
 - Test data generation
 
-## 🚀 Quick Commands Reference
+## Quick Commands Reference
 
 ```bash
 # Quick start (recommended for first time)
@@ -339,7 +334,7 @@ npm run workflow <path>
 node src/index.js help
 ```
 
-## 📋 Available Scripts
+## Available Scripts
 
 | Script | Description |
 |--------|-------------|
@@ -354,4 +349,4 @@ node src/index.js help
 
 ---
 
-**Built with ❤️ using Node.js, OpenAI API, and Jest**
+
